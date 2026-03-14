@@ -1,0 +1,8 @@
+services:
+  - type: static_site
+    name: sorting-algorithms-platform
+    rootDir: web
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: true
+    autoDeploy: true
