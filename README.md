@@ -108,7 +108,7 @@ npm run test
 
 This repository includes a root-level `render.yaml` configured for a static site:
 
-- service type: `static_site`
+- service type: `web` with `env: static`
 - root directory: `web`
 - build command: `npm install && npm run build`
 - publish directory: `dist`
